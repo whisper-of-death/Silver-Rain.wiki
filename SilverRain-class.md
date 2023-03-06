@@ -27,6 +27,31 @@ Creation:
 * rootNode
 
 **Мethods**
+* **addEventListener(_name_, _func_)**
+
+  Register an event listener.
+
+  _name_ - event name.
+
+  _func_ - function.
+
+
+* **removeEventListener(_name_, _func_)**
+
+  Removes an event listener.
+
+  _name_ - event name.
+
+  _func_ - function.
+
+* **trigger(_name_, _list_)**
+
+  Sends an event.
+
+  _name_ - event name.
+
+  _list_ - comma separated list of parameters.
+
 * update()
 * clear(list)
 * clearColor(color)
@@ -39,3 +64,6 @@ Creation:
 * defineNodes(list)
 * undefineNodes(list)
 * isdefineNodes(list)
+
+**Events**
+* **resize**
