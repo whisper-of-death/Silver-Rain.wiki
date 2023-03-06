@@ -78,6 +78,24 @@ const drawTextureNode2 = graphNode.node("drawTexture", {Options});
 
   Framebuffer node. If this parameter is set, then drawing to framebuffer.
 
+**Properties**
+
+* **id**
+
+  Unique identificator.
+
+* **root**
+
+  SilverRain class instance.
+
+* **gl**
+
+  WebGL context.
+
+* **graph**
+
+  If the node created with graph node, then contains a link to this node. Otherwise undefined.
+
 **Methods**
 
 * **addEventListener(_name_, _func_)**
