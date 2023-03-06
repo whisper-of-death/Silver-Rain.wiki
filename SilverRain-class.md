@@ -92,7 +92,14 @@ Creation:
   * "back"
   * "frontandback"
 
-* **program(vertexShaderSrc, fragmentShaderSrc)**
+* **program(_vertexShaderSrc_, _fragmentShaderSrc_)**
+
+  Creates a program from the given shaders.
+
+  _vertexShaderSrc_ - vertex shader source code.
+
+  _fragmentShaderSrc_ - fragment shader source code.
+
 * **importNodes(list)**
 * **node(name, options)**
 * **defineNodes(list)**
