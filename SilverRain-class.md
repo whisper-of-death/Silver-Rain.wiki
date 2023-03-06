@@ -83,9 +83,11 @@ Creation:
 
   _stencil_ - value.
 
-* **cullFace(list)**
+* **cullFace(_list_)**
 
-  Specifies the culling modes. Comma separated list. Case insensitive.
+  Specifies the culling modes.
+
+  _list_ - comma separated list. Case insensitive.
   * "enable"
   * "disable"
   * "front"
@@ -100,7 +102,12 @@ Creation:
 
   _fragmentShaderSrc_ - fragment shader source code.
 
-* **importNodes(list)**
+* **importNodes(_list_)**
+
+  Imports nodes.
+
+  _list_ - comma separated list of nodes. Case insensitive.
+
 * **node(name, options)**
 * **defineNodes(list)**
 * **undefineNodes(list)**
