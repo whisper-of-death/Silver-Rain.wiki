@@ -5,12 +5,20 @@
 **Options**
 
 * **name**
+  <p>Node name. Optional.</p>
 * **setup**
+  <p>Function to be executed before method load() on update. Optional.</p>
 * **cleanup**
+  <p>Function to be executed after method load() on update. Optional.</p>
 * **parentNodes**
+  <p>Set() containing a list of parent nodes. Optional.</p>
 * **update**
+  <p>Boolean value. Enable updating. Default value is true.</p>
 * **enable**
+  <p>Boolean value. Enable updating and instant loading. Default value is true.</p>
 * **mipmap**
+  <p>Boolean value. Enable mimaping. Default value is true.</p>
+
 * **minFilter**
 * **magFilter**
 * **wrapS**
