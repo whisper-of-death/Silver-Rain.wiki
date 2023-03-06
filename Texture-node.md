@@ -80,7 +80,7 @@ const textureNode2 = graphNode.node("texture", {Options});
 
 * **sourceNode**
 
-  Sorce node.
+  Sorce node. Required value.
 
   * Bitmap image
   * Image node
@@ -88,16 +88,25 @@ const textureNode2 = graphNode.node("texture", {Options});
 
 * **instantLoad**
 
-  Loading texture immediately after node creation.
-
+  Boolean value. Loading texture immediately after node creation. Default value is false.
 
 * **premultipliedAlpha**
+
+  Boolean value. Multiplies the alpha channel into the other color channels. Default value is false.
 
 **Properties**
 
 * **texture**
+
+  [WebGLTexture](https://developer.mozilla.org/en-US/docs/Web/API/WebGLTexture) object
+
 * **width**
+
+  Texture width.
+
 * **height**
+
+  Texture height.
 
 **Methods**
 
