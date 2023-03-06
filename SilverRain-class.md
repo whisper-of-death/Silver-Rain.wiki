@@ -96,7 +96,7 @@ Creation:
 
 * **program(_vertexShaderSrc_, _fragmentShaderSrc_)**
 
-  Creates a program from the given shaders.
+  Creates and returns a program from the given shaders.
 
   _vertexShaderSrc_ - vertex shader source code.
 
@@ -108,7 +108,14 @@ Creation:
 
   _list_ - comma separated list of nodes. Case insensitive.
 
-* **node(name, options)**
+* **node(_name_, _options_)**
+
+  Creates and returns a node.
+
+  _name_ - node name.
+
+  _options_ -an object containing node properties.
+
 * **defineNodes(list)**
 * **undefineNodes(list)**
 * **isdefineNodes(list)**
