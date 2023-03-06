@@ -98,6 +98,22 @@ const textureNode2 = graphNode.node("texture", {Options});
 
 **Properties**
 
+* **id**
+
+  Unique identificator.
+
+* **root**
+
+  SilverRain class instance.
+
+* **gl**
+
+  WebGL context.
+
+* **graph**
+
+  If the node created with graph node, then contains a link to this node. Otherwise undefined.
+
 * **texture**
 
   [WebGLTexture](https://developer.mozilla.org/en-US/docs/Web/API/WebGLTexture) object.
