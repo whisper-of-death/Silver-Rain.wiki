@@ -1,4 +1,6 @@
-Instance creation
+**The node is used to store the texture.**
+
+Creation:
 
 ```
 const textureNode1 = silverRain.node("texture", {Options});
@@ -111,8 +113,30 @@ const textureNode2 = graphNode.node("texture", {Options});
 **Methods**
 
 * **addEventListener(name, func)**
+
+  Register an event listener.
+
+  name - event name.
+
+  func - function.
+
+
 * **removeEventListener(name, func)**
+
+  Removes an event listener.
+
+  name - event name.
+
+  func - function.
+
 * **trigger(name, list)**
+
+  Sends an event.
+
+  name - event name.
+
+  list - comma separated list of parameters.
+
 * **addParentNodes(list)**
 * **free()**
 * **generateMipmap()**
