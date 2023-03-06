@@ -19,6 +19,18 @@
 * **mipmap**
   <p>Boolean value. Enable execution method generateMipmap(). Default value is true.</p>
 * **minFilter**
+  <p>Texture minification filter. Case insensitive.</p>
+
+  * "linear"
+  * "nearest"
+  * "nearestmipmapnearest"
+  * "linearmipmapnearest"
+  * "nearestmipmaplinear"
+  * "linearmipmaplinear"
+  * "nearestmipmaplinear"
+
+  <p>Default value is "linear".</p>
+
 * **magFilter**
 * **wrapS**
 * **wrapT**
