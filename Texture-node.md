@@ -19,6 +19,13 @@
 * **instantLoad**
 * **premultipliedAlpha**
 
+**Properties**
+
+* **texture**
+* **width**
+* **height**
+* **powerOfTwo**
+
 **Methods**
 
 * **addEventListener(name, func)**
