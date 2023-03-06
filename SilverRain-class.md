@@ -1,23 +1,27 @@
-<p>Instance creation</p>
+Creation:
 
-`const sr = new SilverRain({Options});`
+`const silverRain = new SilverRain({Options});`
 
 **Options**
 * **webglVersion**
-  <p>1 or 2</p>
-  <p>If the parameter is not set, the maximum possible version will be selected.</p>
+
+  1 or 2. If the parameter is not set, the maximum possible version will be selected.
+
 * **canvas**
-  <p>Element canvas</p>
-  <p>If the element canvas is not set, it will be created automatically.</p>
+
+  Element canvas. If the element canvas is not set, it will be created automatically.
+
 * **preserveDrawingBuffer**
-  <p>If the value is true the buffers will not be cleared and will preserve their values until cleared or overwritten by the author.</p>
-  <p>The default value is false.</p>
+
+  If the value is true the buffers will not be cleared and will preserve their values until cleared or overwritten by the author. The default value is false.
+
 * **precision**
-  <p>Precission settings for shaders. Possible values: 'low', 'medium', high'.</p>
-  <p>The default value is 'medium'.</p>
+
+  Precission settings for shaders. Possible values: 'low', 'medium', high'. The default value is 'medium'.
+
 * **resize**
-  <p>The parameter determines whether or not the size of the element canvas will correspond to the size of the browser window. When set to true, the size of the element canvas will automatically resize when the browser window is resized to exactly fit the size of the browser window.</p>
-  <p>The default value is false.</p>
+  The parameter determines whether or not the size of the element canvas will correspond to the size of the browser window. When set to true, the size of the element canvas will automatically resize when the browser window is resized to exactly fit the size of the browser window. The default value is false.
+
 **Properties**
 * gl
 * rootNode
