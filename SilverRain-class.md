@@ -1,4 +1,6 @@
-const sr = new SilverRain({options});
+<p>Instance creation</p>
+
+`const sr = new SilverRain({options});`
 
 **options**
 * **webglVersion**
