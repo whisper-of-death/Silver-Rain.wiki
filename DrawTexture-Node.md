@@ -22,4 +22,11 @@
 * **clearColor**
 * **framebufferNode**
 
+**Methods**
+
+* **addEventListener(name, func)**
+* **removeEventListener(name, func)**
+* **trigger(name, list)**
+* **addParentNodes(list)**
+* **draw()**
 
