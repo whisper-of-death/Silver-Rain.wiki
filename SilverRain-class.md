@@ -1,4 +1,4 @@
-**The main class of the library**
+**The main class of the library.**
 
 Creation:
 
