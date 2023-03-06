@@ -46,16 +46,31 @@
 
 * **premultipliedAlpha**
 
-  Sets the blending function.
+  Boolean value. Mixing function. Default value is false.
 
 * **instantDraw**
 
+  Boolean value. Draw texture immediately after node creation. Default value is false.
 
 * **eventNode**
+
+  Event node.
+
 * **objectId**
+
+  The value to be written to event node. The node id is written by default.
+
 * **clear**
+
+  Boolean value. Clearing buffers before writing. Default value is false.
+
 * **clearColor**
+
+  Array(4). If this parameter is set, the buffer cleanup color is set.
+
 * **framebufferNode**
+
+  Framebuffer node. If this parameter is set, then drawing to framebuffer.
 
 **Methods**
 
