@@ -100,7 +100,7 @@ const textureNode2 = graphNode.node("texture", {Options});
 
 * **texture**
 
-  [WebGLTexture](https://developer.mozilla.org/en-US/docs/Web/API/WebGLTexture) object
+  [WebGLTexture](https://developer.mozilla.org/en-US/docs/Web/API/WebGLTexture) object.
 
 * **width**
 
@@ -112,32 +112,43 @@ const textureNode2 = graphNode.node("texture", {Options});
 
 **Methods**
 
-* **addEventListener(name, func)**
+* **addEventListener(_name_, _func_)**
 
   Register an event listener.
 
-  name - event name.
+  _name_ - event name.
 
-  func - function.
+  _func_ - function.
 
 
-* **removeEventListener(name, func)**
+* **removeEventListener(_name_, _func_)**
 
   Removes an event listener.
 
-  name - event name.
+  _name_ - event name.
 
-  func - function.
+  _func_ - function.
 
-* **trigger(name, list)**
+* **trigger(_name_, _list_)**
 
   Sends an event.
 
-  name - event name.
+  _name_ - event name.
 
-  list - comma separated list of parameters.
+  _list_ - comma separated list of parameters.
 
-* **addParentNodes(list)**
+* **addParentNodes(_list_)**
+
+  _list_ - comma separated list of parent nodes.
+
 * **free()**
+
+  Removes texture.
+
 * **generateMipmap()**
+
+  Generates mipmap.
+
 * **load()**
+
+  Loads an image into a texture.
