@@ -1,25 +1,40 @@
-<p>Instance creation</p>
+Instance creation
 
 `const textureNode = sr.node("texture", {Options});`
 
 **Options**
 
 * **name**
-  <p>Node name. Optional.</p>
+
+  Node name. Optional.
+
 * **setup**
-  <p>Function to be executed before method load() on update. Optional.</p>
+
+  Function to be executed before method load() on update. Optional.
+
 * **cleanup**
-  <p>Function to be executed after method load() on update. Optional.</p>
+
+  Function to be executed after method load() on update. Optional.
+
 * **parentNodes**
-  <p>Set() containing a list of parent nodes. Optional.</p>
+
+  Set() containing a list of parent nodes. Optional.
+
 * **update**
-  <p>Boolean value. Enable updating. Default value is true.</p>
+
+  Boolean value. Enable updating. Default value is true.
+
 * **enable**
-  <p>Boolean value. Enable updating and instant loading. Default value is true.</p>
+
+  Boolean value. Enable updating and instant loading. Default value is true.
+
 * **mipmap**
-  <p>Boolean value. Enable execution method generateMipmap(). Default value is true.</p>
+
+  Boolean value. Enable execution method generateMipmap(). Default value is true.
+
 * **minFilter**
-  <p>Texture minification filter. Case insensitive.</p>
+
+  Texture minification filter. Case insensitive.
 
   * "linear"
   * "nearest"
@@ -29,11 +44,37 @@
   * "linearmipmaplinear"
   * "nearestmipmaplinear"
 
-  <p>Default value is "linear".</p>
+  Default value is "linear".
 
 * **magFilter**
+
+  Texture magnification filter. Case insensitive.
+
+  * "linear"
+  * "nearest"
+
+  Default value is "linear".
+
 * **wrapS**
+
+  Wrapping function for texture coordinate s. Case insensitive.
+
+  * "clamptoedge"
+  * "mirroredrepeat"
+  * "repeat"
+
+  Default value is "clamptoedge".
+
 * **wrapT**
+
+  Wrapping function for texture coordinate t. Case insensitive.
+
+  * "clamptoedge"
+  * "mirroredrepeat"
+  * "repeat"
+
+  Default value is "clamptoedge".
+
 * **sourceNode**
 * **instantLoad**
 * **premultipliedAlpha**
