@@ -1,6 +1,12 @@
-<p>Instance creation</p>
+**Draws the content of the texture to canvas or framebuffer.**
 
-`const drawTextureNode = sr.node("drawTexture", {Options});`
+Сreation:
+
+```
+const drawTextureNode1 = silverRain.node("drawTexture", {Options});
+const drawTextureNode2 = graphNode.node("drawTexture", {Options});
+
+```
 
 **Options**
 
