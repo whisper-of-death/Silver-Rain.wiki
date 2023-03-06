@@ -10,3 +10,9 @@ const sr = new SilverRain({options});
 * **preserveDrawingBuffer**
   <p>If the value is true the buffers will not be cleared and will preserve their values until cleared or overwritten by the author.</p>
   <p>The default value is false.</p>
+* **precision**
+  <p>Precission settings for shaders. Possible values: 'low', 'medium', high'.</p>
+  <p>The default value is 'medium'.</p>
+* **resize**
+  <p>The parameter determines whether or not the size of the element canvas will correspond to the size of the browser window. When set to true, the size of the element canvas will automatically resize when the browser window is resized to exactly fit the size of the browser window.</p>
+  <p>The default value is false.</p>
