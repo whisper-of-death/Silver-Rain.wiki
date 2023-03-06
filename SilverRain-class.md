@@ -20,8 +20,6 @@
   <p>The default value is false.</p>
 **Properties**
 * gl
-* definedNodes
-* importedNodes
 * rootNode
 
 **Мethods**
