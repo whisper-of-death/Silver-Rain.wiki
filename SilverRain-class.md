@@ -52,18 +52,54 @@ Creation:
 
   _list_ - comma separated list of parameters.
 
-* update()
-* clear(list)
-* clearColor(color)
-* clearDepth(depth)
-* clearStencil(stencil)
-* cullFace(list)
-* program(vertexShaderSrc, fragmentShaderSrc)
-* importNodes(list)
-* node(name, options)
-* defineNodes(list)
-* undefineNodes(list)
-* isdefineNodes(list)
+* **update()**
+
+  Upadating nodes.
+
+* **clear(_list_)**
+
+  Clearing buffers.
+
+  _list_ - comma separated list of buffers. Case insensitive.
+  * "color"
+  * "depth"
+  * "stencil"
+
+* **clearColor(_color_)**
+
+  Specifies the color values used when clearing color buffers.
+
+  _color_ - Array(4).
+
+* **clearDepth(_depth_)**
+
+  Specifies the clear value for the depth buffer. 
+
+  _depth_ - value from 0 to 1.
+
+* **clearStencil(_stencil_)**
+
+  Specifies the clear value for the stencil buffer.
+
+  _stencil_ - value.
+
+* **cullFace(list)**
+
+  Specifies the culling modes. Comma separated list. Case insensitive.
+  * "enable"
+  * "disable"
+  * "front"
+  * "back"
+  * "frontandback"
+
+* **program(vertexShaderSrc, fragmentShaderSrc)**
+* **importNodes(list)**
+* **node(name, options)**
+* **defineNodes(list)**
+* **undefineNodes(list)**
+* **isdefineNodes(list)**
 
 **Events**
 * **resize**
+
+  Event is dispatched when canvas element is resized. The parameter is an object `{width: widthOfCanvas , height: heightOfCanvas}`.
