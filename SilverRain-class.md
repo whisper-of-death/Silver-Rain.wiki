@@ -1,3 +1,5 @@
+**The main class of the library**
+
 Creation:
 
 `const silverRain = new SilverRain({Options});`
