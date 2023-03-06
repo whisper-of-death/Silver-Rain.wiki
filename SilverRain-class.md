@@ -114,11 +114,25 @@ Creation:
 
   _name_ - node name.
 
-  _options_ -an object containing node properties.
+  _options_ - an object containing node properties.
 
-* **defineNodes(list)**
-* **undefineNodes(list)**
-* **isdefineNodes(list)**
+* **defineNodes(_list_)**
+
+  Describes nodes.
+
+  _list_ - comma separated list of objects `{name: nodeName, class: className, file: fileName}`.
+
+* **undefineNodes(_list_)**
+
+  Undefine nodes.
+
+  _list_ - comma separated list of node names.
+
+* **isdefineNodes(_list_)**
+
+  Checks for the existence of node descriptions. Returns true if all nodes in the list are described. Otherwise returns false.
+
+  _list_ - comma separated list of node names.
 
 **Events**
 * **resize**
