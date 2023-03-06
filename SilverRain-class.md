@@ -1,8 +1,8 @@
 <p>Instance creation</p>
 
-`const sr = new SilverRain({options});`
+`const sr = new SilverRain({Options});`
 
-**options**
+**Options**
 * **webglVersion**
   <p>1 or 2</p>
   <p>If the parameter is not set, the maximum possible version will be selected.</p>
@@ -18,3 +18,14 @@
 * **resize**
   <p>The parameter determines whether or not the size of the element canvas will correspond to the size of the browser window. When set to true, the size of the element canvas will automatically resize when the browser window is resized to exactly fit the size of the browser window.</p>
   <p>The default value is false.</p>
+**Properties**
+* gl
+* definedNodes
+* importedNodes
+* rootNode
+
+**Мethods**
+* update()
+* clear(list)
+* clearColor(color)
+* clearDepth(depth)
