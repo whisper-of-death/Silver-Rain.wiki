@@ -17,8 +17,7 @@
 * **enable**
   <p>Boolean value. Enable updating and instant loading. Default value is true.</p>
 * **mipmap**
-  <p>Boolean value. Enable mimaping. Default value is true.</p>
-
+  <p>Boolean value. Enable execution method generateMipmap(). Default value is true.</p>
 * **minFilter**
 * **magFilter**
 * **wrapS**
@@ -32,7 +31,6 @@
 * **texture**
 * **width**
 * **height**
-* **powerOfTwo**
 
 **Methods**
 
