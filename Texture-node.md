@@ -1,6 +1,9 @@
 Instance creation
 
-`const textureNode = sr.node("texture", {Options});`
+```
+const textureNode1 = silverRain.node("texture", {Options});
+const textureNode2 = graphNode.node("texture", {Options});
+```
 
 **Options**
 
@@ -76,7 +79,18 @@ Instance creation
   Default value is "clamptoedge".
 
 * **sourceNode**
+
+  Sorce node.
+
+  * Bitmap image
+  * Image node
+  * Video node
+
 * **instantLoad**
+
+  Loading texture immediately after node creation.
+
+
 * **premultipliedAlpha**
 
 **Properties**
