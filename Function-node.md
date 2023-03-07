@@ -39,7 +39,7 @@ const functionNode2 = graphNode.node("function", {Options});
 
 * **thisValue**
 
-  Keyword this value which will be used when calling the function.
+  Keyword this value which will be used when calling the function. Default value is undefined.
 
 * **instantCall**
 
