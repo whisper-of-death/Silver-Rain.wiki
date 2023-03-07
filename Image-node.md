@@ -33,6 +33,14 @@ const textureNode2 = graphNode.node("image", {Options});
 
   Not used.
 
+* **src**
+
+  Image path.
+
+* **request**
+
+  Custom settings image loading.
+
 **Properties**
 
 * **id**
