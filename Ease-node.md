@@ -36,6 +36,30 @@ const easeNode2 = graphNode.node("ease", {Options});
 * **data**
 
   Data.
+```
+// Example
+[
+  {
+    count: 1,
+    children: [
+      {
+	duration: 5000,
+	count:1,
+	startValue: 0,
+	endValue: 1000,
+	easeFunction: "easeinoutquad",
+      },
+      {
+	duration: 5000,
+	count:1,
+	startValue: 1000,
+	endValue: 0,
+	easeFunction: "easeinoutquad",
+      },
+    ],
+  }
+],
+```
 
 * **autoStart**
 
