@@ -15,11 +15,11 @@ const functionNode2 = graphNode.node("function", {Options});
 
 * **setup**
 
-  Function to be executed before method load() on update. Optional.
+  Function to be executed before method call() on update. Optional.
 
 * **cleanup**
 
-  Function to be executed after method load() on update. Optional.
+  Function to be executed after method call() on update. Optional.
 
 * **parentNodes**
 
