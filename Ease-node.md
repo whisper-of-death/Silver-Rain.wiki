@@ -1,4 +1,4 @@
-**Еhe node is designed to issue time-varying values.**
+**The node is designed to issue time-varying values.**
 
 Creation:
 
