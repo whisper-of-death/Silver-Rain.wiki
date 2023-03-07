@@ -151,6 +151,14 @@ const canvasNode2 = graphNode.node("canvas", {Options});
 
   _list_ - comma separated list of parent nodes.
 
+* **free()**
+
+  Removes texture.
+
+* **generateMipmap()**
+
+  Generates mipmap.
+
 * **draw()**
 
   Drawing.
