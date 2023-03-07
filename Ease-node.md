@@ -46,7 +46,7 @@ const easeNode2 = graphNode.node("ease", {Options});
     children: [
       {
 	duration: 5000,
-	count:1,
+	count: 1,
 	startValue: 0,
 	endValue: 1000,
 	easeFunction: "easeinoutquad",
@@ -55,7 +55,7 @@ const easeNode2 = graphNode.node("ease", {Options});
       },
       {
 	duration: 5000,
-	count:1,
+	count: 1,
 	startValue: 1000,
 	endValue: 0,
 	easeFunction: "easeinoutquad",
