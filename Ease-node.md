@@ -41,6 +41,8 @@ const easeNode2 = graphNode.node("ease", {Options});
 [
   {
     count: 1,
+    onStart: () => {console.log("start");},
+    onEnd: () => {console.log("end");},
     children: [
       {
 	duration: 5000,
@@ -48,6 +50,8 @@ const easeNode2 = graphNode.node("ease", {Options});
 	startValue: 0,
 	endValue: 1000,
 	easeFunction: "easeinoutquad",
+        onStartIteration: () => {console.log("startIteration");},
+        onEndIteration: () => {console.log("endIteration");},
       },
       {
 	duration: 5000,
