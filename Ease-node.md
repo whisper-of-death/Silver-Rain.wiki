@@ -152,3 +152,65 @@ const easeNode2 = graphNode.node("ease", {Options});
 
 * **value**
 
+  If the current time interval contains channels then an object is returned. Otherwise, the number.
+
+**Methods**
+
+* **addEventListener(_name_, _func_)**
+
+  Register an event listener.
+
+  _name_ - event name.
+
+  _func_ - function.
+
+
+* **removeEventListener(_name_, _func_)**
+
+  Removes an event listener.
+
+  _name_ - event name.
+
+  _func_ - function.
+
+* **trigger(_name_, _list_)**
+
+  Sends an event.
+
+  _name_ - event name.
+
+  _list_ - comma separated list of parameters.
+
+* **addParentNodes(_list_)**
+
+  _list_ - comma separated list of parent nodes.
+
+* **start()**
+
+  Start of calculations.
+
+* **restart()**
+
+  Restart of calculations.
+
+* **abort()**
+
+  Abort of calculations.
+
+* **pause()**
+
+  Pause in calculations.
+
+* **resume()**
+
+  Resuming calculations.
+
+* **break()**
+
+  Interruption of processing of the current time interval.
+
+* **calculate()**
+
+  Calculating values.
+
+
