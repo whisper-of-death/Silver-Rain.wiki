@@ -94,6 +94,10 @@ const textureNode2 = graphNode.node("image", {Options});
 
   _list_ - comma separated list of parent nodes.
 
+* **async load()**
+
+  Loading an image. Returns a promise that resolves successfully after the image is loaded.
+
 * **free()**
 
   Removes image.
