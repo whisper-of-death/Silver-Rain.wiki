@@ -5,6 +5,7 @@ Creation:
 ```
 const easeNode1 = silverRain.node("ease", {Options});
 const easeNode2 = graphNode.node("ease", {Options});
+```
 
 **Options**
 
