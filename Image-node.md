@@ -3,8 +3,8 @@
 Creation:
 
 ```
-const textureNode1 = silverRain.node("image", {Options});
-const textureNode2 = graphNode.node("image", {Options});
+const imageNode1 = silverRain.node("image", {Options});
+const imageNode2 = graphNode.node("image", {Options});
 ```
 
 **Options**
