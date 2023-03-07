@@ -37,7 +37,7 @@ const easeNode2 = graphNode.node("ease", {Options});
 
   Data.
 ```
-// Example
+// Example 1
 [
   {
     count: 1,
@@ -64,6 +64,50 @@ const easeNode2 = graphNode.node("ease", {Options});
   }
 ],
 ```
+```
+// Example 2
+[
+  {
+    count: Infinity,
+    children: [
+      {
+        duration: 2000,
+        count:1,
+        name: "1",
+        channels: {
+          x: {
+            startValue: -500,
+            endValue: 500,
+            easeFunction: "easeinoutsine",
+          },
+          y: {
+            startValue: 0,
+            endValue: 500,
+            easeFunction: "easeinoutsine",
+          },
+        }
+      },
+      {
+        duration: 2000,
+        count:1,
+        name: "2",
+        channels: {
+          x: {
+            startValue: 500,
+            endValue: -500,
+            easeFunction: "easeinoutsine",
+          },
+          y: {
+            startValue: 500,
+            endValue: 0,
+            easeFunction: "easeinoutsine",
+          },
+        }
+      },
+    ],
+  }
+],
+```
 
 * **autoStart**
 
@@ -80,4 +124,31 @@ const easeNode2 = graphNode.node("ease", {Options});
 * **onResume**
 
   The function to be executed when the event resume occurs.
+
+**Properties**
+
+* **id**
+
+  Unique identificator.
+
+* **root**
+
+  SilverRain class instance.
+
+* **gl**
+
+  WebGL context.
+
+* **graph**
+
+  If the node created with graph node, then contains a link to this node. Otherwise undefined.
+
+* **status**
+
+  Calculation status.
+  * "stop"
+  * "run"
+  * "pause"
+
+* **value**
 
