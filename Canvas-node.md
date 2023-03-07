@@ -15,11 +15,11 @@ const canvasNode2 = graphNode.node("canvas", {Options});
 
 * **setup**
 
-  Function to be executed before method load() on update. Optional.
+  Function to be executed before method draw() on update. Optional.
 
 * **cleanup**
 
-  Function to be executed after method load() on update. Optional.
+  Function to be executed after method draw() on update. Optional.
 
 * **parentNodes**
 
