@@ -108,6 +108,38 @@ const easeNode2 = graphNode.node("ease", {Options});
   }
 ],
 ```
+  * "linear"
+  * "easeinsine"
+  * "easeoutsine"
+  * "easeinoutsine"
+  * "easeincubic"
+  * "easeoutcubic"
+  * "easeinoutcubic"
+  * "easeinquint"
+  * "easeoutquint"
+  * "easeinoutquint"
+  * "easeincirc"
+  * "easeoutcirc"
+  * "easeinoutcirc"
+  * "easeinelastic"
+  * "easeoutelastic"
+  * "easeinoutelastic"
+  * "easeinquad"
+  * "easeoutquad"
+  * "easeinoutquad"
+  * "easeinquart"
+  * "easeoutquart"
+  * "easeinoutquart"
+  * "easeinexpo"
+  * "easeoutexpo"
+  * "easeinoutexpo"
+  * "easeinback"
+  * "easeoutback"
+  * "easeinoutback"
+  * "easeinbounce"
+  * "easeoutbounce"
+  * "easeinoutbounce"
+  
 
 * **autoStart**
 
