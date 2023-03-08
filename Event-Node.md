@@ -66,33 +66,52 @@ const eventNode2 = graphNode.node("event", {Options});
 
 **Methods**
 
-* **addEventListener(_name_, _func_)**
+* **addEventListener(_object_)**
 
   Register an event listener.
 
-  _name_ - event name.
+  _object_ - parameters.
 
-  _func_ - function.
-
-
-* **removeEventListener(_name_, _func_)**
-
-  Removes an event listener.
-
-  _name_ - event name.
-
-  _func_ - function.
-
-* **trigger(_name_, _list_)**
-
-  Sends an event.
-
-  _name_ - event name.
-
-  _list_ - comma separated list of parameters.
+    * event
+    * phase
+      * "up"
+      * "down"
+    * id
+    * object
+    * func
 
 * **addParentNodes(_list_)**
 
   _list_ - comma separated list of parent nodes.
 
+* **setCursorStyle(_object_)**
 
+  Sets the cursor style.
+
+  _object_ - parameters.
+
+    * id (can be an array)
+    * object (can be an array)
+    * cursor
+
+* **removeCursorStyle(_object_)**
+
+  Removes the cursor style.
+
+  _object_ - parameters.
+
+    * id (can be an array)
+    * object (can be an array)
+
+* **link(_object_)
+
+  Creates a link and navigates to it.
+
+  _object_ - parameters.
+
+  * url
+  * target
+    * "_blank"
+    * "_parent"
+    * "_self"
+    * "_top"
