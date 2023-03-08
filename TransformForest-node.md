@@ -38,7 +38,7 @@ const transformForestNode2 = graphNode.node("transformForest", {Options});
   Data.
 
 ```
-// Example
+// Data definition
 {
   rotate: {
     transformMatrix: () => Mat4.rotateYLeft(easeNode1.value.rotate),
@@ -69,8 +69,41 @@ const transformForestNode2 = graphNode.node("transformForest", {Options});
   }
 }
 ```
+```
+// Data access
+transformMatrix: () => tForestNode1.forest.rotate.panno.trans1_1.scale1_1.trans1_2.worldMatrix,
+```
 
 * **instantCalc**
 
   Boolean value. Calculating immediately after node creation. Default value is false.
+
+**Properties**
+
+* **id**
+
+  Unique identificator.
+
+* **root**
+
+  SilverRain class instance.
+
+* **gl**
+
+  WebGL context.
+
+* **graph**
+
+  If the node created with graph node, then contains a link to this node. Otherwise undefined.
+
+**Methods**
+
+* **addParentNodes(_list_)**
+
+  _list_ - comma separated list of parent nodes.
+
+* **calculate()**
+
+  Calculation of values.
+
 
