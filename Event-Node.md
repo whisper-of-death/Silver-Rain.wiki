@@ -103,7 +103,7 @@ const eventNode2 = graphNode.node("event", {Options});
     * id (can be an array)
     * object (can be an array)
 
-* **link(_object_)
+* **link(_object_)**
 
   Creates a link and navigates to it.
 
