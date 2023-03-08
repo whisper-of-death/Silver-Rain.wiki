@@ -38,7 +38,7 @@ const eventNode2 = graphNode.node("event", {Options});
   Polygon culling. Default value is "none".
   * "front"
   * "back"
-  " "none"
+  * "none"
 
 * **coordSystem**
 
