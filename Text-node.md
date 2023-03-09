@@ -217,3 +217,20 @@ const textNode2 = graphNode.node("text", {Options});
 
   Texture height.
 
+**Methods**
+
+* **addParentNodes(_list_)**
+
+  _list_ - comma separated list of parent nodes.
+
+* **free()**
+
+  Removes texture.
+
+* **generateMipmap()**
+
+  Generates mipmap.
+
+* **draw()**
+
+  Draw.
