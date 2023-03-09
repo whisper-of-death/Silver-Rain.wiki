@@ -15,11 +15,11 @@ const textNode2 = graphNode.node("text", {Options});
 
 * **setup**
 
-  Function to be executed before method load() on update. Optional.
+  Function to be executed before method draw() on update. Optional.
 
 * **cleanup**
 
-  Function to be executed after method load() on update. Optional.
+  Function to be executed after method draw() on update. Optional.
 
 * **parentNodes**
 
@@ -172,9 +172,21 @@ const textNode2 = graphNode.node("text", {Options});
 
   * **shadowOffsetX**
 
-   = 0;
-	shadowOffsetY = 0;
-	shadowBlur = 0;
-	lineHeight = 1.1;
-	instantDraw = false;
+  The distance that shadows will be offset horizontally. The default value is 0.
+
+  * **shadowOffsetY**
+
+  The distance that shadows will be offset vertically. The default value is 0.
+ 
+  * **shadowBlur**
+
+  The amount of blur applied to shadows. The default value is 0.
+
+  * **lineHeight**
+
+  Line height. The default value is 1.1.
+
+  * **instantDraw**
+
+  Boolean value. Draw texture immediately after node creation. The default value is false.
 
