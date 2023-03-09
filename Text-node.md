@@ -80,41 +80,42 @@ const textNode2 = graphNode.node("text", {Options});
 
   Default value is "clamptoedge".
 
-  * **paddingTop**
+* **paddingTop**
 
   Height of the padding area on the top of an element. The default value is 0.
 
-  * **paddingBottom**
+* **paddingBottom**
 
   Height of the padding area on the bottom of an element. The default value is 0.
 
-  * **paddingLeft**
+* **paddingLeft**
 
   Width of the padding area to the left of an element. The default value is 0.
 
-  * **paddingRight**
+* **paddingRight**
 
   Width of the padding area to the right of an element. The default value is 0.
 
-  * **fontFamily**
+* **fontFamily**
 
   Font family. The default value is "sans-serif".
 
-  * **fontSize**
+* **fontSize**
 
   Font size. The default value is 10.
 
-  * **fontWeight**
+* **fontWeight**
 
   Font weight. The default value is "normal".
 
-  * **fontStyle**
+* **fontStyle**
 
   Font style. The default value is "normal".
 
-  * **textBaseline**
+* **textBaseline**
 
   Baseline alignment setting.
+
   * "top"
   * "hanging"
   * "middle"
@@ -124,7 +125,7 @@ const textNode2 = graphNode.node("text", {Options});
 
   The default value is "alphabetic".
 
-  * **textAlign**
+* **textAlign**
 
   * "start"
   * "end"
@@ -134,59 +135,85 @@ const textNode2 = graphNode.node("text", {Options});
 
   The default value is "left".
 
-  * **text**
+* **text**
 
   Text.
 
-  * **fineText**
+* **fineText**
 
   The boolean value. Text formatting. The default value is false.
 
-  * **maxWidth**
+* **maxWidth**
 
   Maximum text block width. The default value is 500.
 
-  * **shrink**
+* **shrink**
 
-  ??? The default value is true.
+  to do! The default value is true.
 
-  * **grow**
+* **grow**
 
-  ??? The default value is true.
+  to do! The default value is true.
 
-  * **alpha**
+* **alpha**
   
   Alpha channel value. The default value is 1.
 
-  * **сolor**
+* **сolor**
 
   Foreground color. The default value is "#000000".
 
-  * **backgroundColor**
+* **backgroundColor**
 
-  Background color.  The default value is "#ffffff".
+  Background color.  The default value is undefined.
 
-  * **shadowColor**
+* **shadowColor**
 
   Shadow color. The default value is "#888888".
 
-  * **shadowOffsetX**
+* **shadowOffsetX**
 
   The distance that shadows will be offset horizontally. The default value is 0.
 
-  * **shadowOffsetY**
+* **shadowOffsetY**
 
   The distance that shadows will be offset vertically. The default value is 0.
  
-  * **shadowBlur**
+* **shadowBlur**
 
   The amount of blur applied to shadows. The default value is 0.
 
-  * **lineHeight**
+* **lineHeight**
 
   Line height. The default value is 1.1.
 
-  * **instantDraw**
+* **instantDraw**
 
   Boolean value. Draw texture immediately after node creation. The default value is false.
+
+**Properties**
+
+* **id**
+
+  Unique identificator.
+
+* **root**
+
+  SilverRain class instance.
+
+* **gl**
+
+  WebGL context.
+
+* **graph**
+
+  If the node created with graph node, then contains a link to this node. Otherwise undefined.
+
+* **width**
+
+  Texture width.
+
+* **height**
+
+  Texture height.
 
