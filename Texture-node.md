@@ -116,7 +116,7 @@ const textureNode2 = graphNode.node("texture", {Options});
 
 * **texture**
 
-  [WebGLTexture](https://developer.mozilla.org/en-US/docs/Web/API/WebGLTexture) object.
+  WebGLTexture object.
 
 * **width**
 
