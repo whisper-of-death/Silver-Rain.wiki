@@ -1,0 +1,159 @@
+**The node creates text with Canvas API and stores it in a texture.**
+
+Creation:
+
+```
+const textNode1 = silverRain.node("text", {Options});
+const textNode2 = graphNode.node("text", {Options});
+```
+
+**Options**
+
+* **name**
+
+  Node name. Optional.
+
+* **setup**
+
+  Function to be executed before method load() on update. Optional.
+
+* **cleanup**
+
+  Function to be executed after method load() on update. Optional.
+
+* **parentNodes**
+
+  Set() containing a list of parent nodes. Optional.
+
+* **update**
+
+  Boolean value. Enable updating. The default value is true.
+
+* **enable**
+
+  Boolean value. Enable updating and instant loading. The default value is true.
+
+* **mipmap**
+
+  Boolean value. Enable execution method generateMipmap(). The default value is true.
+
+* **minFilter**
+
+  Texture minification filter. Case insensitive.
+
+  * "linear"
+  * "nearest"
+  * "nearestmipmapnearest"
+  * "linearmipmapnearest"
+  * "nearestmipmaplinear"
+  * "linearmipmaplinear"
+  * "nearestmipmaplinear"
+
+  Default value is "linear".
+
+* **magFilter**
+
+  Texture magnification filter. Case insensitive.
+
+  * "linear"
+  * "nearest"
+
+  Default value is "linear".
+
+* **wrapS**
+
+  Wrapping function for texture coordinate s. Case insensitive.
+
+  * "clamptoedge"
+  * "mirroredrepeat"
+  * "repeat"
+
+  Default value is "clamptoedge".
+
+* **wrapT**
+
+  Wrapping function for texture coordinate t. Case insensitive.
+
+  * "clamptoedge"
+  * "mirroredrepeat"
+  * "repeat"
+
+  Default value is "clamptoedge".
+
+  * **paddingTop**
+
+  Height of the padding area on the top of an element. The default value is 0.
+
+  * **paddingBottom**
+
+  Height of the padding area on the bottom of an element. The default value is 0.
+
+  * **paddingLeft**
+
+  Width of the padding area to the left of an element. The default value is 0.
+
+  * **paddingRight**
+
+  Width of the padding area to the right of an element. The default value is 0.
+
+  * **fontFamily**
+
+  Font family. The default value is "sans-serif".
+
+  * **fontSize**
+
+  Font size. The default value is 10.
+
+  * **fontWeight**
+
+  Font weight. The default value is "normal".
+
+  * **fontStyle**
+
+  Font style. The default value is "normal".
+
+  * **textBaseline**
+
+  Baseline alignment setting.
+  * "top"
+  * "hanging"
+  * "middle"
+  * "alphabetic"
+  * "ideographic"
+  * "bottom"
+
+  The default value is "alphabetic".
+
+  * **textAlign**
+
+  * "start"
+  * "end"
+  * "left"
+  * "right"
+  * "center"
+
+  The default value is "left".
+
+  * **text**
+
+  Text.
+
+  * **fineText**
+
+  The boolean value. Text formatting. The default value is false.
+
+
+ = false;
+	maxWidth = 500;
+	shrink = true;
+	grow = true;
+	alpha = 1;
+	color = "#000000";
+	backgroundColor = "#ffffff";
+	shadowColor = "#888888";
+	shadowOffsetX = 0;
+	shadowOffsetY = 0;
+	shadowBlur = 0;
+	lineHeight = 1.1;
+	instantDraw = false;
+
