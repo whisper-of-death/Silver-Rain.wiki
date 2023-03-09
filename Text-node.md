@@ -143,17 +143,17 @@ const textNode2 = graphNode.node("text", {Options});
 
   The boolean value. Text formatting. The default value is false.
 
-* **maxWidth**
+* **desiredWidth**
 
-  Maximum text block width. The default value is 500.
+  Desired text width. The default value is 500.
 
 * **shrink**
 
-  to do! The default value is true.
+  Allows the text width to be less than the desired width. The default value is true.
 
 * **grow**
 
-  to do! The default value is true.
+  Allows the text width to be greater than the desired width. The default value is true.
 
 * **alpha**
   
