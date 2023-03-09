@@ -148,18 +148,31 @@ const textNode2 = graphNode.node("text", {Options});
 
   * **shrink**
 
+  ??? The default value is true.
 
   * **grow**
 
-  Allows a text block to expand if its width exceeds the maximum width. The default value is true.
+  ??? The default value is true.
 
-	 = true;
-	grow = true;
-	alpha = 1;
-	color = "#000000";
-	backgroundColor = "#ffffff";
-	shadowColor = "#888888";
-	shadowOffsetX = 0;
+  * **alpha**
+  
+  Alpha channel value. The default value is 1.
+
+  * **сolor**
+
+  Foreground color. The default value is "#000000".
+
+  * **backgroundColor**
+
+  Background color.  The default value is "#ffffff".
+
+  * **shadowColor**
+
+  Shadow color. The default value is "#888888".
+
+  * **shadowOffsetX**
+
+   = 0;
 	shadowOffsetY = 0;
 	shadowBlur = 0;
 	lineHeight = 1.1;
