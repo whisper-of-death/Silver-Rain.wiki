@@ -1,4 +1,4 @@
-**Node outputs text to canvas or framebuffer.**
+**The Node outputs text to canvas or framebuffer.**
 
 Creation:
 
@@ -39,21 +39,23 @@ const drawTextNode2 = graphNode.node("drawText", {Options});
 
 * **transformMatrix**
 
-  Transformation matrix. Default value is identity matrix.
+  Transformation matrix. The default value is identity matrix.
 
 * **lookatMatrix**
 
+  Lookat matrix. The default value is identity matrix.
+
 * **projectionMatrix**
 
-  Projection matrix. Default value is identity matrix.
+  Projection matrix. The default value is identity matrix.
 
 * **premultipliedAlpha**
 
-  Boolean value. Mixing function. Default value is true.
+  Boolean value. Mixing function. The default value is true.
 
 * **instantDraw**
 
-  Boolean value. Draw text immediately after node creation. Default value is false.
+  Boolean value. Draw text immediately after node creation. The default value is false.
 
 * **eventNode**
 
@@ -89,7 +91,7 @@ const drawTextNode2 = graphNode.node("drawText", {Options});
 
 * **clear**
 
-  Boolean value. Clearing buffers before writing. Default value is false.
+  Boolean value. Clearing buffers before writing. The default value is false.
 
 * **clearColor**
 
