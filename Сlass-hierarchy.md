@@ -10,9 +10,17 @@
     * SilverRainEventNode
     * SilverRainFunctionNode
     * SilverRainGraphNode
+    * SilverRainImageNode
+    * SilverRainRegionNode
+    * SilverRainSdfFontNode
+    * SilverRainTextEffectNode
+    * SilverRainTextObjectNode
+    * SilverRainTransformForestNode
+    * SilverRainVideoNode
 
   * SilverRainBase3dNode
     * SilverRain3dCubeNode
+    * SilverRainRectangleNode
 
   * SilverRainBaseTextureNode
     * SilverRainAtlasNode
@@ -20,9 +28,11 @@
     * SilverRainFramebuffer2dNode
       * SilverRainEffectNode
       * SilverRainGenerateNode
+      * SilverRainTransitionNode
     * SilverRainFramebuffer3dNode
       * SilverRainFramebufferNode
-    * 
+    * SilverRainTextNode
+    * SilverRainTextureNode
 
 
 
