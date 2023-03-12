@@ -31,7 +31,7 @@ const textNode2 = graphNode.node("text", {Options});
 
 * **enable**
 
-  Boolean value. Enable updating and instant loading. The default value is true.
+  Boolean value. Enable updating and instant drawing. The default value is true.
 
 * **mipmap**
 
