@@ -90,7 +90,4 @@ const sdfFontNode2 = graphNode.node("sdfFont", {Options});
 
   Loading a font. Returns a promise that resolves successfully after the font is loaded.
 
-* **free()**
-
-  Removes image.
 
