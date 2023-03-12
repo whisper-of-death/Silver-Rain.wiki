@@ -97,3 +97,39 @@ const drawTextNode2 = graphNode.node("drawText", {Options});
 
   Array(4). If this parameter is set, the buffer cleanup color is set.
 
+**Properties**
+
+* **id**
+
+  Unique identificator.
+
+* **root**
+
+  SilverRain class instance.
+
+* **gl**
+
+  WebGL context.
+
+* **graph**
+
+  If the node created with graph node, then contains a link to this node. Otherwise undefined.
+
+* **width**
+
+  Text width.
+
+* **height**
+
+  Text height.
+
+**Methods**
+
+* **addParentNodes(_list_)**
+
+  _list_ - comma separated list of parent nodes.
+
+* **draw()**
+  
+  Text output.
+
