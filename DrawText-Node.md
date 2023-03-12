@@ -1,0 +1,97 @@
+**Node outputs text to canvas or framebuffer.**
+
+Creation:
+
+```
+const drawTextNode1 = silverRain.node("drawText", {Options});
+const drawTextNode2 = graphNode.node("drawText", {Options});
+```
+
+**Options**
+
+* **name**
+
+  Node name. Optional.
+
+* **setup**
+
+  Function to be executed before method draw() on update. Optional.
+
+* **cleanup**
+
+  Function to be executed after method draw() on update. Optional.
+
+* **parentNodes**
+
+  Set() containing a list of parent nodes. Optional.
+
+* **update**
+
+  Boolean value. Enable updating. The default value is true.
+
+* **enable**
+
+  Boolean value. Enable updating and instant drawing. The default value is true.
+
+* **fontNode**
+
+  SdfFont node.
+
+* **transformMatrix**
+
+  Transformation matrix. Default value is identity matrix.
+
+* **lookatMatrix**
+
+* **projectionMatrix**
+
+  Projection matrix. Default value is identity matrix.
+
+* **premultipliedAlpha**
+
+  Boolean value. Mixing function. Default value is true.
+
+* **instantDraw**
+
+  Boolean value. Draw text immediately after node creation. Default value is false.
+
+* **eventNode**
+
+  Event node.
+
+* **text**
+  
+  Text.
+
+* **size**
+
+  Font size.
+
+* **color**
+
+  Text color.
+
+* **smoothSdf**
+
+  Sdf font smoothing. The default value is 0.1.
+
+* **smoothMsdf**
+
+  Msdf font smoothing. The default value is 2.
+
+* **objectId**
+
+  The value to be written to event node. The node id is written by default.
+
+* **framebufferNode**
+
+  Framebuffer node. If this parameter is set, then drawing to framebuffer.
+
+* **clear**
+
+  Boolean value. Clearing buffers before writing. Default value is false.
+
+* **clearColor**
+
+  Array(4). If this parameter is set, the buffer cleanup color is set.
+
