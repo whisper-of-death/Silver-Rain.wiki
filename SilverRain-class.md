@@ -5,9 +5,10 @@ Creation:
 `const silverRain = new SilverRain({Options});`
 
 **Options**
+
 * **webglVersion**
 
-  1 or 2. If the parameter is not set, the maximum possible version will be selected.
+  WebGL version. 1 or 2. If the parameter is not set, the maximum possible version will be selected.
 
 * **canvas**
 
@@ -22,11 +23,18 @@ Creation:
   Precission settings for shaders. Possible values: 'low', 'medium', high'. The default value is 'medium'.
 
 * **resize**
+
   The parameter determines whether or not the size of the element canvas will correspond to the size of the browser window. When set to true, the size of the element canvas will automatically resize when the browser window is resized to exactly fit the size of the browser window. The default value is false.
 
 **Properties**
+
 * gl
+
+  WebGL context.
+
 * rootNode
+
+  Must contain a reference to the root node.
 
 **Мethods**
 
