@@ -27,6 +27,14 @@
     * SilverRainCanvasNode
     * SilverRainFramebuffer2dNode
       * SilverRainEffectNode
+        * SilverRainAdjustmentNode
+        * SilverRainBokehNode
+        * SilverRainLuminanceNode
+        * SilverRainNoiseNode
+        * SilverRainPixelationNode
+        * SilverRainSepiaNode
+        * SilverRainSobelNode
+        * SilverRainToonNode
       * SilverRainGenerateNode
       * SilverRainTransitionNode
     * SilverRainFramebuffer3dNode
