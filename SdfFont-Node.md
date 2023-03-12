@@ -80,3 +80,17 @@ const sdfFontNode2 = graphNode.node("sdfFont", {Options});
 
   Object containing font data.
 
+**Methods**
+
+* **addParentNodes(_list_)**
+
+  _list_ - comma separated list of parent nodes.
+
+* **async load()**
+
+  Loading a font. Returns a promise that resolves successfully after the font is loaded.
+
+* **free()**
+
+  Removes image.
+
