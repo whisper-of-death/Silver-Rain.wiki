@@ -1,9 +1,7 @@
 * SilverRainBase
+
   * SilverRain
   * SilverRainBaseNode
-    * SilverRainDraw3dNode
-    * SilverRainDrawSpriteNode
-    * SilverRainDrawTextNode
     * SilverRainDrawTextObjectNode
     * SilverRainDrawTextureNode
     * SilverRainEaseNode
@@ -14,11 +12,15 @@
     * SilverRainRegionNode
     * SilverRainSdfFontNode
     * SilverRainTextEffectNode
+
+      * SilverRainTextEffect1Node
+
     * SilverRainTextObjectNode
     * SilverRainTransformForestNode
     * SilverRainVideoNode
 
   * SilverRainBase3dNode
+
     * SilverRain3dCubeNode
     * SilverRainRectangleNode
 
@@ -26,7 +28,10 @@
     * SilverRainAtlasNode
     * SilverRainCanvasNode
     * SilverRainFramebuffer2dNode
+
+      * SilverRainCircleNode
       * SilverRainEffectNode
+
         * SilverRainAdjustmentNode
         * SilverRainBokehNode
         * SilverRainLuminanceNode
@@ -35,10 +40,50 @@
         * SilverRainSepiaNode
         * SilverRainSobelNode
         * SilverRainToonNode
+
       * SilverRainGenerateNode
       * SilverRainTransitionNode
+
+        * SilverRainBounceNode
+        * SilverRainBowTieHorizontalNode
+        * SilverRainBowTieVerticalNode
+        * SilverRainBurnOutNode
+        * SilverRainCircleCropNode
+        * SilverRainCircleOpenNode
+        * SilverRainColorDistanceNode
+        * SilverRainCrossHatchNode
+        * SilverRainDirectionalNode
+        * SilverRainDirectionalWarpNode
+        * SilverRainDisplacementMapNode
+        * SilverRainDisplacementNode
+        * SilverRainDissolveNode
+        * SilverRainDotsNode
+        * SilverRainDreamyNode
+        * SilverRainFadeGrayscaleNode
+        * SilverRainFlyEyeNode
+        * SilverRainGlitchMemoriesNode
+        * SilverRainGridFlipNode
+        * SilverRainHexagonNode
+        * SilverRainLeafNode
+        * SilverRainLinearBlurNode
+        * SilverRainMixNode
+        * SilverRainPerlinNode
+        * SilverRainPinwheelNode
+        * SilverRainRadialNode
+        * SilverRainRippleNode
+        * SilverRainSimpleZoomNode
+        * SilverRainSwirlNode
+        * SilverRainWindowBlindsNode
+        * SilverRainWindowsliceNode
+        * SilverRainWipeDownNode
+        * SilverRainWipeLeftNode
+        * SilverRainWipeRightNode
+        * SilverRainWipeUpNode
+
     * SilverRainFramebuffer3dNode
+
       * SilverRainFramebufferNode
+
     * SilverRainTextNode
     * SilverRainTextureNode
 
