@@ -73,6 +73,14 @@ const eventNode2 = graphNode.node("event", {Options});
   _object_ - parameters.
 
     * event
+      * "click"
+      * "touchmove"
+      * "over"
+      * "out"
+      * "up"
+      * "down"
+      * "move"
+      * "wheel"
     * phase
       * "up"
       * "down"
