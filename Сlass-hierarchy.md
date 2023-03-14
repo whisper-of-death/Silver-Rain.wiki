@@ -34,6 +34,7 @@
 
         * SilverRainAdjustmentNode
         * SilverRainBokehNode
+        * SilverRainDrosteNode
         * SilverRainLuminanceNode
         * SilverRainNoiseNode
         * SilverRainPixelationNode
