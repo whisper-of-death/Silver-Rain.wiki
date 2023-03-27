@@ -78,6 +78,14 @@ const drawTextureNode2 = graphNode.node("drawTexture", {Options});
 
   Framebuffer node. If this parameter is set, then drawing to framebuffer.
 
+* **width**
+  
+  The width of the rendered rectangle. The default value is the width of the texture.
+
+* **height**
+
+  The height of the rendered rectangle. The default value is the height of the texture.
+
 **Properties**
 
 * **id**
