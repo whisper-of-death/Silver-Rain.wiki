@@ -88,6 +88,28 @@ const eventNode2 = graphNode.node("event", {Options});
     * object
     * func
 
+* **removeEventListener(_object_)**
+
+  Removes an event listener.
+
+  _object_ - parameters.
+
+    * event
+      * "click"
+      * "touchmove"
+      * "over"
+      * "out"
+      * "up"
+      * "down"
+      * "move"
+      * "wheel"
+    * phase
+      * "up"
+      * "down"
+    * id
+    * object
+    * func
+
 * **addParentNodes(_list_)**
 
   _list_ - comma separated list of parent nodes.
