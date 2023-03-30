@@ -82,4 +82,12 @@ const atlasNode2 = graphNode.node("atlas", {Options});
 
 * **imageSrc**
 
+  Image path.
+
+* **jsonSrc**
+
+  Json file path.
+
+* **request**
+
 
