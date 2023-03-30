@@ -126,4 +126,21 @@ const atlasNode2 = graphNode.node("atlas", {Options});
 
   Texture height.
 
+**Methods**
+
+* **addParentNodes(_list_)**
+
+  _list_ - comma separated list of parent nodes.
+
+* **free()**
+
+  Removes texture.
+
+* **generateMipmap()**
+
+  Generates mipmap.
+
+* **load()**
+
+  Loads an image into a texture and json file.
 
