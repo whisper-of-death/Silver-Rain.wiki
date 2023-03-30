@@ -140,6 +140,10 @@ const atlasNode2 = graphNode.node("atlas", {Options});
 
   Removes texture.
 
+* **freeImage()**
+
+  Removes image.
+
 * **generateMipmap()**
 
   Generates mipmap.
