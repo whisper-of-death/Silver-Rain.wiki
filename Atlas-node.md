@@ -96,3 +96,34 @@ const atlasNode2 = graphNode.node("atlas", {Options});
 
   Boolean value. Multiplies the alpha channel into the other color channels. Default value is false.
 
+**Properties**
+
+* **id**
+
+  Unique identificator.
+
+* **root**
+
+  SilverRain class instance.
+
+* **gl**
+
+  WebGL context.
+
+* **graph**
+
+  If the node created with graph node, then contains a link to this node. Otherwise undefined.
+
+* **texture**
+
+  WebGLTexture object.
+
+* **width**
+
+  Texture width.
+
+* **height**
+
+  Texture height.
+
+
