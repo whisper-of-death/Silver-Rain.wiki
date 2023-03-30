@@ -126,6 +126,10 @@ const atlasNode2 = graphNode.node("atlas", {Options});
 
   Texture height.
 
+* **data**
+
+  Atlas data.
+
 **Methods**
 
 * **addParentNodes(_list_)**
