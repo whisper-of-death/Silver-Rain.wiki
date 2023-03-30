@@ -92,3 +92,7 @@ const atlasNode2 = graphNode.node("atlas", {Options});
 
   Custom settings loading.
 
+* **premultipliedAlpha**
+
+  Boolean value. Multiplies the alpha channel into the other color channels. Default value is false.
+
