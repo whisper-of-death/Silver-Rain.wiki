@@ -46,6 +46,14 @@ const eventNode2 = graphNode.node("event", {Options});
   * "left"
   * "right"
 
+* **deltaX**
+
+  Minimum x-axis movement that will not be interpreted as a movement.
+
+* **deltaY**
+
+  Minimum y-axis movement that will not be interpreted as a movement.
+
 **Properties**
 
 * **id**
