@@ -152,8 +152,10 @@ const atlasNode2 = graphNode.node("atlas", {Options});
 
   Loads an image into a texture and json file.
 
-* **spriteInfo(__spriteName__)**
+* **spriteInfo(_spriteName_)**
   
+  _spriteName_ - sprite name.
+
   Returns information about the sprite.
 
   * width
